@@ -29,6 +29,5 @@ build/
 
 # Symbol processing
 ephemeral/
-config.bat
 node_modules
 .vscode/
